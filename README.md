@@ -1,5 +1,9 @@
 ### Hi, I'm Samkelo Khoza 👋
 
+Motivated Computer Science student with a strong academic foundation in Application Development. I'm Skilled in Java Kotlin React Typescript and Solid Understanding of Software development principles, problem solving and user focused design. Eager to learn and contribute to a professional environment to help drive innovation through technology.
+
+---
+
 **Junior Application & Web Developer** based in **Sandton, Johannesburg** — building practical web and mobile applications with **Java, Kotlin, TypeScript, and React**.
 
 - 🎓 Studying **Bachelor of Computer & Information Sciences in Application Development** at **IIE Emeris** (2026–Present)
