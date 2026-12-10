@@ -30,9 +30,9 @@ Motivated Computer Science student with a strong academic foundation in Applicat
 ### Featured Projects
 
 - **[Empowering the Nation](https://github.com/VCSTDN2024/xhaw5112-2025-CodeM-Mango-.git)** *(WIL Group Project)* — Responsive web and cross-platform mobile upskilling platform built with HTML5, CSS, and Kotlin, featuring an interactive course fee & multi-course discount calculator and a low-bandwidth-friendly UI.
-- **[Algo Flow](https://github.com/SK174-Pro)** *(Academic Project)* — Youth coding and algorithmic learning web application built with HTML5, CSS, and JavaScript, structured around foundational Computer Science concepts for learners aged 16–25.
-- **[QuickChat](https://github.com/SK174-Pro)** *(Academic Project)* — Java messaging application featuring user registration, authentication, and structured message handling.
-- **[AerolinkScheduling System](https://github.com/EMGPSD/prog6112-g2-2026-prog6112-practical-assignment-1-backup-link-sk174-pro.git)** *(Academic Project)* — Java clinical records application applying Object-Oriented Programming, inheritance, and patient categorization.
+- **[Algo Flow](https://github.com/VCSTDN2024/wede5020-part-1-assignment-1-SK174-Pro.git)** *(Academic Project)* — Youth coding and algorithmic learning web application built with HTML5, CSS, and JavaScript, structured around foundational Computer Science concepts for learners aged 16–25.
+- **[Chef APP](ttps://github.com/VCSTDN2024/mast5112-part-3-SK174-Pro.git)** *(Academic Project)* — Java messaging application featuring user registration, authentication, and structured message handling.
+- **[Aerolink Scheduling System](https://github.com/EMGPSD/prog6112-g2-2026-prog6112-practical-assignment-1-backup-link-sk174-pro.git)** *(Academic Project)* — replaces manual paper gate logging with a digital scheduling console for a single terminal covering five departure gates across eight daily time slots. It enforces strict data validation, prevents gate conflicts, and produces operational performance analytics.
 
 ---
 
